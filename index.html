@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aurora Acessórios - acessórios femininos delicados e modernos.">
+    <title>Aurora Acessórios | Sua beleza em cada detalhe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="top-bar">
+        <p>✨ Frete grátis nas compras acima de R$ 199</p>
+    </div>
+
+    <div class="header-main">
+
+        <button class="menu-btn" id="menuBtn">
+            ☰
+        </button>
+
+        <a href="#inicio" class="logo">
+            <span>✦</span>
+            <div>
+                <strong>Aurora</strong>
+                <small>Acessórios</small>
+            </div>
+        </a>
+
+        <nav class="nav" id="nav">
+
+            <a href="#inicio">Início</a>
+            <a href="#novidades">Novidades</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#promocoes">Promoções</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#contato">Contato</a>
+
+        </nav>
+
+        <div class="header-actions">
+
+            <button id="searchButton" title="Pesquisar">
+                🔍
+            </button>
+
+            <button id="favoriteButton" title="Favoritos">
+                ♡
+                <span id="favoriteCount">0</span>
+            </button>
+
+            <button id="cartButton" title="Carrinho">
+                🛍️
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="search-area" id="searchArea">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Digite o nome do produto..."
+        >
+        <button id="searchSubmit">Pesquisar</button>
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<main>
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">NOVA COLEÇÃO 2026</span>
+
+        <h1>
+            Seu estilo merece
+            <span>brilhar.</span>
+        </h1>
+
+        <p>
+            Acessórios delicados, modernos e feitos para
+            deixar cada momento ainda mais especial.
+        </p>
+
+        <a href="#produtos" class="btn-primary">
+            Comprar agora →
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <div class="hero-circle">
+            ✨
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ================= BENEFÍCIOS ================= -->
+
+<section class="benefits">
+
+    <div class="benefit">
+        <div>🔒</div>
+        <div>
+            <strong>Compra segura</strong>
+            <p>Seus dados protegidos</p>
+        </div>
+    </div>
+
+    <div class="benefit">
+        <div>🚚</div>
+        <div>
+            <strong>Envio rápido</strong>
+            <p>Receba com segurança</p>
+        </div>
+    </div>
+
+    <div class="benefit">
+        <div>💳</div>
+        <div>
+            <strong>Pagamento seguro</strong>
+            <p>Pix e cartões</p>
+        </div>
+    </div>
+
+    <div class="benefit">
+        <div>💗</div>
+        <div>
+            <strong>Troca fácil</strong>
+            <p>Até 7 dias</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIAS ================= -->
+
+<section class="section" id="categorias">
+
+    <div class="section-title">
+
+        <span>ENCONTRE SEU ESTILO</span>
+
+        <h2>Compre por categoria</h2>
+
+        <p>
+            Escolha seus acessórios favoritos
+        </p>
+
+    </div>
+
+    <div class="categories">
+
+        <button data-category="Anéis">
+            <span>💍</span>
+            Anéis
+        </button>
+
+        <button data-category="Colares">
+            <span>📿</span>
+            Colares
+        </button>
+
+        <button data-category="Pulseiras">
+            <span>✨</span>
+            Pulseiras
+        </button>
+
+        <button data-category="Brincos">
+            <span>💎</span>
+            Brincos
+        </button>
+
+        <button data-category="Berloques">
+            <span>🌸</span>
+            Berloques
+        </button>
+
+        <button data-category="Tornozeleiras">
+            <span>🦋</span>
+            Tornozeleiras
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= NOVIDADES ================= -->
+
+<section class="section products-section" id="novidades">
+
+    <div class="section-title">
+
+        <span>ACABOU DE CHEGAR</span>
+
+        <h2>Novidades</h2>
+
+        <p>
+            Descubra os acessórios que acabaram de chegar
+        </p>
+
+    </div>
+
+    <div class="products-grid" id="newProducts"></div>
+
+</section>
+
+
+<!-- ================= MAIS VENDIDOS ================= -->
+
+<section class="section products-section">
+
+    <div class="section-title">
+
+        <span>OS QUERIDINHOS</span>
+
+        <h2>Mais vendidos</h2>
+
+        <p>
+            Os favoritos das nossas clientes
+        </p>
+
+    </div>
+
+    <div class="products-grid" id="bestProducts"></div>
+
+</section>
+
+
+<!-- ================= PROMOÇÃO ================= -->
+
+<section class="promotion" id="promocoes">
+
+    <div>
+
+        <span>OFERTA ESPECIAL</span>
+
+        <h2>
+            Até <strong>30% OFF</strong>
+            em acessórios selecionados
+        </h2>
+
+        <p>
+            Aproveite enquanto durar o estoque.
+        </p>
+
+        <a href="#produtos" class="btn-primary">
+            Aproveitar oferta
+        </a>
+
+    </div>
+
+    <div class="promotion-icon">
+        ✨
+    </div>
+
+</section>
+
+
+<!-- ================= TODOS PRODUTOS ================= -->
+
+<section class="section products-section" id="produtos">
+
+    <div class="section-title">
+
+        <span>NOSSA LOJA</span>
+
+        <h2>Todos os produtos</h2>
+
+        <p>
+            Encontre o acessório perfeito para você
+        </p>
+
+    </div>
+
+
+    <!-- FILTROS -->
+
+    <div class="filters">
+
+        <div>
+            <label>Categoria</label>
+
+            <select id="categoryFilter">
+
+                <option value="all">Todas</option>
+                <option value="Anéis">Anéis</option>
+                <option value="Colares">Colares</option>
+                <option value="Pulseiras">Pulseiras</option>
+                <option value="Brincos">Brincos</option>
+                <option value="Berloques">Berloques</option>
+                <option value="Tornozeleiras">Tornozeleiras</option>
+
+            </select>
+
+        </div>
+
+
+        <div>
+            <label>Preço máximo</label>
+
+            <select id="priceFilter">
+
+                <option value="all">Todos</option>
+                <option value="50">Até R$ 50</option>
+                <option value="100">Até R$ 100</option>
+                <option value="150">Até R$ 150</option>
+                <option value="200">Até R$ 200</option>
+
+            </select>
+
+        </div>
+
+
+        <div>
+            <label>Ordenar</label>
+
+            <select id="sortFilter">
+
+                <option value="default">
+                    Mais recentes
+                </option>
+
+                <option value="lowest">
+                    Menor preço
+                </option>
+
+                <option value="highest">
+                    Maior preço
+                </option>
+
+                <option value="rating">
+                    Melhor avaliados
+                </option>
+
+                <option value="sales">
+                    Mais vendidos
+                </option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <div class="products-grid" id="productsGrid"></div>
+
+</section>
+
+
+<!-- ================= AVALIAÇÕES ================= -->
+
+<section class="section reviews-section">
+
+    <div class="section-title">
+
+        <span>QUEM COMPRA, AMA</span>
+
+        <h2>Avaliações</h2>
+
+        <p>
+            Veja o que nossas clientes estão dizendo
+        </p>
+
+    </div>
+
+
+    <div class="reviews">
+
+        <article class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "Os acessórios são lindos e chegaram super
+                rápido. Com certeza vou comprar novamente!"
+            </p>
+
+            <strong>Mariana S.</strong>
+
+            <small>Cliente verificada</small>
+
+        </article>
+
+
+        <article class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "A qualidade me surpreendeu muito.
+                As peças são delicadas e maravilhosas."
+            </p>
+
+            <strong>Juliana M.</strong>
+
+            <small>Cliente verificada</small>
+
+        </article>
+
+
+        <article class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "Minha experiência foi perfeita do começo
+                ao fim. Amei minha compra!"
+            </p>
+
+            <strong>Beatriz R.</strong>
+
+            <small>Cliente verificada</small>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SOBRE ================= -->
+
+<section class="about" id="sobre">
+
+    <div class="about-image">
+        ✦
+    </div>
+
+    <div class="about-content">
+
+        <span>SOBRE A AURORA</span>
+
+        <h2>
+            Beleza nos pequenos detalhes.
+        </h2>
+
+        <p>
+            A Aurora Acessórios nasceu para mostrar que
+            pequenos detalhes podem transformar completamente
+            um visual.
+        </p>
+
+        <p>
+            Nossa missão é oferecer acessórios delicados,
+            modernos e de qualidade, para que cada mulher
+            possa expressar sua personalidade.
+        </p>
+
+        <div class="about-values">
+
+            <div>
+                <strong>♡</strong>
+                <span>Delicadeza</span>
+            </div>
+
+            <div>
+                <strong>✦</strong>
+                <span>Qualidade</span>
+            </div>
+
+            <div>
+                <strong>∞</strong>
+                <span>Estilo</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTATO ================= -->
+
+<section class="section contact" id="contato">
+
+    <div class="section-title">
+
+        <span>FALE CONOSCO</span>
+
+        <h2>Entre em contato</h2>
+
+        <p>
+            Estamos aqui para ajudar você
+        </p>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+
+            <div>
+                <span>💬</span>
+
+                <div>
+                    <strong>WhatsApp</strong>
+                    <p>(41) 99999-9999</p>
+                </div>
+            </div>
+
+
+            <div>
+                <span>📷</span>
+
+                <div>
+                    <strong>Instagram</strong>
+                    <p>@auroraacessorios</p>
+                </div>
+            </div>
+
+
+            <div>
+                <span>✉️</span>
+
+                <div>
+                    <strong>E-mail</strong>
+                    <p>contato@auroraacessorios.com</p>
+                </div>
+            </div>
+
+
+            <div>
+                <span>🕐</span>
+
+                <div>
+                    <strong>Atendimento</strong>
+                    <p>Segunda a sexta, 9h às 18h</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <form id="contactForm" class="contact-form">
+
+            <input
+                type="text"
+                placeholder="Seu nome"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Seu e-mail"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="Assunto"
+                required
+            >
+
+            <textarea
+                placeholder="Digite sua mensagem..."
+                required
+            ></textarea>
+
+            <button class="btn-primary">
+                Enviar mensagem
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= WHATSAPP ================= -->
+
+<a
+    href="https://wa.me/5541999999999"
+    target="_blank"
+    class="whatsapp"
+>
+    💬
+</a>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+
+            <a href="#inicio" class="logo">
+
+                <span>✦</span>
+
+                <div>
+                    <strong>Aurora</strong>
+                    <small>Acessórios</small>
+                </div>
+
+            </a>
+
+            <p>
+                Sua beleza em cada detalhe.
+                Acessórios delicados para momentos especiais.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Loja</h3>
+
+            <a href="#produtos">Todos os produtos</a>
+            <a href="#novidades">Novidades</a>
+            <a href="#promocoes">Promoções</a>
+            <a href="#categorias">Categorias</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Atendimento</h3>
+
+            <a href="#contato">Contato</a>
+            <a href="#">Política de troca</a>
+            <a href="#">Política de privacidade</a>
+            <a href="#">Termos de uso</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Redes sociais</h3>
+
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+            <a href="https://wa.me/5541999999999">
+                WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Aurora Acessórios. Todos os direitos reservados.
+        </p>
+
+        <p>
+            Pix • Visa • Mastercard • Elo
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= MODAL PRODUTO ================= -->
+
+<div class="modal" id="productModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="closeProductModal">
+            ×
+        </button>
+
+        <div id="productDetails"></div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= MODAL CARRINHO ================= -->
+
+<div class="modal" id="cartModal">
+
+    <div class="modal-content cart-modal">
+
+        <button class="modal-close" id="closeCartModal">
+            ×
+        </button>
+
+        <h2>Meu carrinho 🛍️</h2>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+
+            <div>
+                <span>Subtotal</span>
+                <strong id="cartSubtotal">
+                    R$ 0,00
+                </strong>
+            </div>
+
+            <button id="checkoutButton" class="btn-primary">
+                Ir para o checkout
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CHECKOUT ================= -->
+
+<div class="modal" id="checkoutModal">
+
+    <div class="modal-content checkout-modal">
+
+        <button class="modal-close" id="closeCheckout">
+            ×
+        </button>
+
+        <h2>Finalizar compra</h2>
+
+        <form id="checkoutForm">
+
+            <h3>Dados pessoais</h3>
+
+            <input
+                type="text"
+                placeholder="Nome completo"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="CPF"
+                required
+            >
+
+            <input
+                type="tel"
+                placeholder="Telefone"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="E-mail"
+                required
+            >
+
+
+            <h3>Endereço</h3>
+
+            <input
+                type="text"
+                placeholder="CEP"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="Endereço"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="Número"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="Complemento"
+            >
+
+            <input
+                type="text"
+                placeholder="Bairro"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="Cidade"
+                required
+            >
+
+            <select required>
+
+                <option value="">
+                    Estado
+                </option>
+
+                <option>PR</option>
+                <option>SP</option>
+                <option>SC</option>
+                <option>RS</option>
+                <option>RJ</option>
+                <option>MG</option>
+
+            </select>
+
+
+            <h3>Forma de pagamento</h3>
+
+            <div class="payment-options">
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="pix"
+                        required
+                    >
+                    💚 Pix
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="credit"
+                    >
+                    💳 Cartão de crédito
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="debit"
+                    >
+                    💳 Cartão de débito
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="boleto"
+                    >
+                    📄 Boleto
+                </label>
+
+            </div>
+
+
+            <div class="checkout-summary">
+
+                <strong>Resumo do pedido</strong>
+
+                <div id="checkoutSummary"></div>
+
+                <hr>
+
+                <div class="summary-total">
+
+                    <span>Total</span>
+
+                    <strong id="checkoutTotal">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="btn-primary"
+            >
+                Finalizar pedido
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ================= TOAST ================= -->
+
+<div id="toast" class="toast"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
